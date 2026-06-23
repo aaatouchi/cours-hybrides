@@ -1,0 +1,119 @@
+openapi: 3.0.3
+info:
+  title: API Cours Hybrides UM6SS
+  version: 1.0.0
+servers:
+  - url: /api/v1
+security:
+  - bearerAuth: []
+paths:
+  /hybrid-courses:
+    get:
+      summary: Liste paginee des cours hybrides
+      parameters:
+        - in: query
+          name: date
+          schema: { type: string, format: date }
+        - in: query
+          name: promotion_id
+          schema: { type: integer }
+        - in: query
+          name: enseignant_id
+          schema: { type: integer }
+      responses:
+        "200": { description: Liste paginee }
+    post:
+      summary: Creation d'un cours hybride
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HybridCourseInput"
+      responses:
+        "201": { description: Cours cree }
+  /hybrid-courses/{id}/attendance:
+    get:
+      summary: Etats de presence live
+      parameters:
+        - $ref: "#/components/parameters/id"
+      responses:
+        "200": { description: Liste et KPI }
+  /hybrid-courses/{id}/attendance/recalculate:
+    post:
+      summary: Recalcul complet des presences
+      parameters:
+        - $ref: "#/components/parameters/id"
+      responses:
+        "200": { description: Etats recalcules }
+  /hybrid-courses/{id}/qr/generate:
+    post:
+      summary: Generation d'une session QR TTL 20 secondes
+      parameters:
+        - $ref: "#/components/parameters/id"
+      responses:
+        "201": { description: Token QR }
+  /qr/scan:
+    post:
+      summary: Scan QR etudiant
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [token, etudiant_id]
+              properties:
+                token: { type: string, minLength: 64, maxLength: 64 }
+                etudiant_id: { type: integer }
+      responses:
+        "201": { description: Presence enregistree }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  parameters:
+    id:
+      in: path
+      name: id
+      required: true
+      schema: { type: integer }
+  schemas:
+    HybridCourseInput:
+      type: object
+      required:
+        - name
+        - date
+        - pointage_start_hour
+        - heure_debut
+        - heure_fin
+        - tolerance
+        - attendance_mode
+        - tracking_method
+        - etablissement_id
+        - promotion_id
+        - type_cours_id
+        - annee_universitaire
+        - salles_ids
+        - enseignant_id
+      properties:
+        name: { type: string }
+        date: { type: string, format: date }
+        pointage_start_hour: { type: string, example: "08:00" }
+        heure_debut: { type: string, example: "08:30" }
+        heure_fin: { type: string, example: "10:30" }
+        tolerance: { type: integer, example: 15 }
+        attendance_mode: { type: string, enum: [normal, bicheck] }
+        exit_capture_window: { type: integer, minimum: 1, maximum: 120 }
+        tracking_method: { type: string, enum: [biostar, qr_code] }
+        annee_universitaire: { type: string, example: "2025-2026" }
+        etablissement_id: { type: integer }
+        ville_id: { type: integer }
+        promotion_id: { type: integer }
+        type_cours_id: { type: integer }
+        enseignant_id: { type: integer }
+        salles_ids:
+          type: array
+          items: { type: integer }
+

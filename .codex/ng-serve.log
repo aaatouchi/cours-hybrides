@@ -1,0 +1,115 @@
+
+> cours-hybrides-front@1.0.0 start
+> ng serve "--host" "127.0.0.1" "--port" "4202"
+
+Initial chunk files | Names         | Raw size | Estimated transfer size
+polyfills.js        | polyfills     | 33.71 kB |                11.02 kB
+main.js             | main          | 29.70 kB |                 5.58 kB
+styles.css          | styles        |  6.92 kB |                 1.69 kB
+
+                    | Initial total | 70.33 kB |                18.29 kB
+
+Application bundle generation complete. [9.915 seconds]
+
+Watch mode enabled. Watching for file changes...
+  ➜  Local:   http://127.0.0.1:4202/
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 29.82 kB |                 5.61 kB
+
+Application bundle generation complete. [3.833 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 30.53 kB |                 5.76 kB
+
+Application bundle generation complete. [1.085 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size | Estimated transfer size
+styles.css          | styles |  6.98 kB |                 1.71 kB
+
+Application bundle generation complete. [0.620 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 31.51 kB |                 5.99 kB
+
+Application bundle generation complete. [8.913 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 32.30 kB |                 6.11 kB
+
+Application bundle generation complete. [3.229 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 32.98 kB |                 6.38 kB
+
+Application bundle generation complete. [2.055 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 32.96 kB |                 6.35 kB
+
+Application bundle generation complete. [1.791 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 33.80 kB |                 6.51 kB
+
+Application bundle generation complete. [2.477 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size | Estimated transfer size
+styles.css          | styles |  7.17 kB |                 1.76 kB
+
+Application bundle generation complete. [2.491 seconds]
+
+HMR update sent to client(s).
+
+No output file changes.
+
+Application bundle generation complete. [4.292 seconds]
+
+Initial chunk files | Names  | Raw size | Estimated transfer size
+main.js             | main   | 34.30 kB |                 6.65 kB
+styles.css          | styles |  7.37 kB |                 1.80 kB
+
+Application bundle generation complete. [3.447 seconds]
+
+Page reload sent to client(s).
+
+No output file changes.
+
+Application bundle generation complete. [4.767 seconds]
+
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 35.10 kB |                 6.74 kB
+
+Application bundle generation complete. [6.096 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 43.54 kB |                 7.78 kB
+
+Application bundle generation complete. [6.018 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size | Estimated transfer size
+styles.css          | styles |  7.73 kB |                 1.85 kB
+
+Application bundle generation complete. [1.259 seconds]
+
+HMR update sent to client(s).
+
+No output file changes.
+
+Application bundle generation complete. [5.240 seconds]
+
+Initial chunk files | Names | Raw size | Estimated transfer size
+main.js             | main  | 43.54 kB |                 7.76 kB
+
+Application bundle generation complete. [0.780 seconds]
+
+Page reload sent to client(s).
